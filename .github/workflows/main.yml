@@ -31,7 +31,8 @@ jobs:
         id: generate-snake
         uses: ./
         with:
-          github_user_name: cpotgieter18
+        github_user_name: cpotgieter18
+        svg_out_path: dist/github-contribution-grid-snake.svg
           
           outputs: |
             dist/github-contribution-grid-snake.svg
